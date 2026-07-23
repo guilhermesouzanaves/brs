@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    
+<head>
+    <img src="logo-tucano.png" alt="Logo Tucano CANAÍ" class="logo-tucano">
+    <img src="maquina.jpg" alt="Máquina de Alta Pressão CANAÍ" class="imagem-produto">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CANAÍ - Máquinas de Alta Pressão</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #ffffff;
+            text-align: center;
+            overflow-x: hidden;
+            position: relative;
+            background-color: #0b140b; /* Tom escuro de verde/preto para transição */
+        }
+
+        /* Fundo da Floresta cobrindo toda a tela */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            /* Imagem de fundo da floresta */
+            background: 
+                linear-gradient(rgba(0, 0, 0, 0.70), rgba(0, 0, 0, 0.70)),
+                url("floresta.jpg") center/cover no-repeat;
+            opacity: 0.8; /* Ajuste para deixar a floresta mais clara ou mais escura (0.1 a 1.0) */
+            z-index: -1;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 25px 15px;
+            border-bottom: 3px solid #ffb300;
+        }
+
+        /* Estilo para a Logo do Tucano no topo */
+        .logo-tucano {
+            width: 120px; /* Tamanho da logo do tucano */
+            height: auto;
+            border: none;
+            margin-bottom: 10px;
+            filter: drop-shadow(0px 4px 8px rgba(0,0,0,0.5));
+        }
+
+        h1 {
+            color: #ffb300;
+            font-size: 50px;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            color: #ffffff;
+            font-size: 26px;
+            margin-top: 5px;
+        }
+
+        .imagem-produto {
+            width: 900px;
+            max-width: 90%;
+            border-radius: 15px;
+            border: 4px solid #ffb300;
+            margin-top: 25px;
+            height: auto;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+        }
+
+        section {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 10px;
+        }
+
+        p {
+            font-size: 20px;
+            line-height: 1.8;
+        }
+
+        .caixa {
+            background: rgba(20, 25, 20, 0.85); /* Fundo sutilmente esverdeado e transparente */
+            padding: 25px;
+            margin: 20px 0;
+            border-left: 8px solid #ffb300;
+            border-radius: 10px;
+            text-align: left;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .caixa ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .caixa li {
+            font-size: 18px;
+            line-height: 2;
+        }
+
+        h3 {
+            color: #ffb300;
+            font-size: 24px;
+            margin-top: 0;
+        }
+
+        .btn-whatsapp {
+            display: inline-block;
+            background: #ffb300;
+            color: #000000;
+            padding: 18px 40px;
+            border-radius: 10px;
+            font-size: 22px;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: background 0.3s, transform 0.2s;
+            box-shadow: 0 4px 15px rgba(255, 179, 0, 0.4);
+        }
+
+        .btn-whatsapp:hover {
+            background: #ffaa00;
+            transform: scale(1.03);
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.95);
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 1px solid #333;
+        }
+
+        /* Adaptação para celulares */
+        @media (max-width: 600px) {
+            .logo-tucano { width: 90px; }
+            h1 { font-size: 36px; }
+            h2 { font-size: 20px; }
+            p, .caixa li { font-size: 16px; }
+            .btn-whatsapp { font-size: 18px; padding: 15px 25px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="logo-tucano.png" alt="Logo Tucano CANAÍ" class="logo-tucano">
+        <h1>CANAÍ</h1>
+        <h2>MÁQUINAS DE ALTA PRESSÃO</h2>
+    </header>
+
+    <img src="SUA_IMAGEM.jpg" alt="Máquina de Alta Pressão CANAÍ" class="imagem-produto">
+
+    <section>
+        <h2>A solução completa para limpeza profissional.</h2>
+
+        <p>
+            A <strong>CANAÍ Máquinas de Alta Pressão</strong> foi desenvolvida para quem busca potência, economia e praticidade.<br>
+            Nosso equipamento possui um reservatório de <strong>1000 litros</strong>, bomba de alta pressão, motor de alto desempenho e estrutura reforçada, oferecendo autonomia para diversos tipos de serviços.
+        </p>
+
+        <div class="caixa">
+            <h3>✔️ Benefícios</h3>
+            <ul>
+                <li>🔹 Reservatório de 1000 litros para maior autonomia.</li>
+                <li>🔹 Alta pressão para remoção de sujeiras difíceis.</li>
+                <li>🔹 Economia de água comparada à lavagem convencional.</li>
+                <li>🔹 Equipamento robusto e resistente.</li>
+                <li>🔹 Fácil transporte e instalação.</li>
+                <li>🔹 Baixa necessidade de manutenção.</li>
+            </ul>
+        </div>
+
+        <div class="caixa">
+            <h3>✔️ Onde utilizar</h3>
+            <ul>
+                <li>🚗 Lava Rápidos</li>
+                <li>🚜 Máquinas Agrícolas</li>
+                <li>🚛 Caminhões</li>
+                <li>🚐 Vans</li>
+                <li>🚙 Carros</li>
+                <li>🏍️ Motos</li>
+                <li>🏭 Indústrias</li>
+                <li>🏢 Empresas</li>
+                <li>🏠 Calçadas</li>
+                <li>🧱 Pátios</li>
+                <li>🐄 Fazendas</li>
+                <li>🚜 Implementos Agrícolas</li>
+            </ul>
+        </div>
+
+        <div class="caixa">
+            <h3>✔️ Por que escolher a CANAÍ?</h3>
+            <p>
+                A CANAÍ oferece equipamentos desenvolvidos para quem precisa trabalhar com eficiência.<br>
+                Nossa máquina proporciona alta pressão constante, excelente rendimento e grande autonomia graças ao tanque de 1000 litros.<br><br>
+                É ideal para empresas de limpeza, lava rápidos, produtores rurais, prefeituras e prestadores de serviços que precisam de um equipamento confiável e de alta produtividade.
+            </p>
+        </div>
+
+        <a href="https://wa.me/5543999730899?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento." target="_blank" class="btn-whatsapp">
+            📲 Solicite um Orçamento
+        </a>
+    </section>
+
+    <footer>
+        <h2>CANAÍ</h2>
+        <p>Máquinas de Alta Pressão • Potência • Qualidade • Durabilidade</p>
+    </footer>
+
+</body>
+</html>
